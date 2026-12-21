@@ -43,7 +43,7 @@
         { "target": "nsis", "arch": ["x64", "arm64"] },
         { "target": "portable", "arch": ["x64"] }
       ],
-      "artifactName": "AHbsolute-Browser-${version}-${arch}-${target}.${ext}",
+      "artifactName": "AHbsolute-Browser-${version}-${arch}.${ext}",
       "fileAssociations": [
         { "ext": ["htm", "html"], "name": "HTML Document", "role": "Viewer" }
       ],
@@ -58,6 +58,7 @@
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
       "shortcutName": "AHbsolute Browser",
+      "artifactName": "AHbsolute-Browser-${version}-${arch}-setup.${ext}",
       "installerIcon": "../assets/brand/icon.ico",
       "uninstallerIcon": "../assets/brand/icon.ico",
       "installerLanguages": ["ru_RU", "en_US"],
