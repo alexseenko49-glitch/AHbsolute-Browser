@@ -21,6 +21,7 @@
     "electron-builder": "^26.18.0"
   },
   "build": {
+    "publish": null,
     "appId": "com.ahbsolute.browser",
     "productName": "AHbsolute Browser",
     "copyright": "© AHbsolute",
