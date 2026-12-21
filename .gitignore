@@ -1,0 +1,16 @@
+node_modules/
+windows/dist/
+windows/out/
+*.log
+.DS_Store
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/captures/
+*.iml
+.kotlin/
+# Test artefacts
+test-results/

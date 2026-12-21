@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand palette (fixed) -->
+    <color name="space_900">#070816</color>
+    <color name="space_800">#0D1030</color>
+    <color name="space_700">#161A46</color>
+    <color name="nebula_violet">#7B5CFF</color>
+    <color name="nebula_magenta">#D65BFF</color>
+    <color name="aurora_cyan">#3FE0FF</color>
+    <color name="star_white">#F4F6FF</color>
+</resources>

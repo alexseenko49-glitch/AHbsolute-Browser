@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>AHbsolute Browser — бренд-лист</title>
+<style>
+  :root {
+    --space-900:#070816; --space-800:#0d1030; --space-700:#161a46;
+    --violet:#7b5cff; --magenta:#d65bff; --cyan:#3fe0ff; --white:#f4f6ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; width: 1440px; color: var(--white);
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--space-900) url(../textures/cosmos-bg.svg) center top / cover no-repeat; min-height: 100vh; overflow: hidden;
+  }
+  .wrap { padding: 56px 64px 64px; }
+  .hero { display: flex; align-items: center; justify-content: space-between; margin-bottom: 40px; }
+  .hero img { height: 120px; }
+  .tag { font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: #b9c2ff; text-align: right; line-height: 1.7; }
+  h2 { font-size: 14px; letter-spacing: .16em; text-transform: uppercase; color: #b9c2ff; font-weight: 600; margin: 0 0 16px; }
+  .glass {
+    position: relative; border-radius: 28px; padding: 28px;
+    background: linear-gradient(160deg, rgba(244,246,255,.14), rgba(244,246,255,.05)) , url(../textures/glass-noise.png);
+    border: 1px solid rgba(255,255,255,.18);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,.35), inset 0 -1px 0 rgba(63,224,255,.35), 0 20px 60px rgba(2,3,10,.5);
+    backdrop-filter: blur(24px) saturate(160%);
+  }
+  .grid { display: grid; gap: 24px; margin-bottom: 24px; }
+  .g3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .g2 { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .tile { border-radius: 22px; height: 300px; display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; }
+  .tile img { width: 200px; }
+  .tile .cap { position: absolute; left: 18px; bottom: 14px; font-size: 13px; opacity: .75; }
+  .dark { background: var(--space-900); }
+  .light { background: #f4f6ff; color: var(--space-900); }
+  .cosmos { background: url(../textures/cosmos-bg.jpg) center / cover; }
+  .sizes { display: flex; align-items: flex-end; gap: 24px; }
+  .sizes figure { margin: 0; text-align: center; font-size: 12px; color: #b9c2ff; }
+  .sizes img { display: block; margin: 0 auto 10px; image-rendering: auto; }
+  .android { display: flex; gap: 20px; align-items: center; }
+  .android > * { width: 120px !important; height: 120px !important; flex: none; }
+  .adaptive { width: 150px; height: 150px; position: relative; overflow: hidden;
+    background:
+      radial-gradient(circle at 30% 28%, rgba(123,92,255,.7), rgba(123,92,255,.2) 35%, rgba(123,92,255,0) 62%),
+      radial-gradient(circle at 78% 22%, rgba(214,91,255,.5), rgba(214,91,255,0) 40%),
+      radial-gradient(circle at 62% 95%, rgba(63,224,255,.5), rgba(63,224,255,0) 55%),
+      linear-gradient(135deg, #161a46, #0d1030, #070816); }
+  .adaptive img { position: absolute; inset: -21%; width: 142%; height: 142%; }
+  .mono { width: 150px; height: 150px; border-radius: 50%; background: #d9dcff; display: flex; align-items: center; justify-content: center; }
+  .mono svg { width: 174px; height: 174px; flex: none; }
+  .tex { height: 210px; border-radius: 18px; border: 1px solid rgba(255,255,255,.12); position: relative; overflow: hidden; }
+  .tex .cap { position: absolute; left: 14px; bottom: 10px; font-size: 13px; background: rgba(7,8,22,.6); padding: 4px 10px; border-radius: 999px; }
+  .palette { display: grid; grid-template-columns: repeat(7, 1fr); gap: 14px; }
+  .sw { border-radius: 18px; height: 120px; padding: 12px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 12px; border: 1px solid rgba(255,255,255,.14); }
+  .sw b { font-size: 13px; }
+  .grad { height: 56px; border-radius: 16px; margin-top: 14px; background: linear-gradient(90deg, #7b5cff, #d65bff, #3fe0ff); }
+  .grad2 { height: 56px; border-radius: 16px; margin-top: 10px; background: linear-gradient(90deg, #7b5cff, #3fe0ff); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img src="logo-full.svg" alt="AHbsolute Browser">
+    <div class="tag">Design 1<br>Космос и Liquid Glass<br>Windows · Android</div>
+  </div>
+
+  <div class="grid g3">
+    <div class="tile dark"><img src="logo-mark.svg" alt=""><span class="cap">Тёмный фон · space-900</span></div>
+    <div class="tile light"><img src="logo-mark.svg" alt=""><span class="cap">Светлый фон</span></div>
+    <div class="tile cosmos"><div class="glass" style="padding:40px;border-radius:44px"><img src="logo-mark.svg" alt="" style="width:160px;display:block"></div><span class="cap">На стекле поверх cosmos-bg</span></div>
+  </div>
+
+  <div class="grid g2">
+    <div class="glass">
+      <h2>Размеры (PNG, 1:1)</h2>
+      <div class="sizes">
+        <figure><img src="png/logo-16.png" width="16" height="16">16</figure>
+        <figure><img src="png/logo-24.png" width="24" height="24">24</figure>
+        <figure><img src="png/logo-32.png" width="32" height="32">32</figure>
+        <figure><img src="png/logo-48.png" width="48" height="48">48</figure>
+        <figure><img src="png/logo-64.png" width="64" height="64">64</figure>
+        <figure><img src="png/logo-128.png" width="112" height="112">128</figure>
+        <figure><img src="logo-mark-simple.svg" width="112" height="112">simple</figure>
+      </div>
+    </div>
+    <div class="glass">
+      <h2>Android: legacy · round · adaptive · themed</h2>
+      <div class="android">
+        <img src="../../android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" width="150" height="150">
+        <img src="../../android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png" width="150" height="150">
+        <div class="adaptive" style="border-radius:50%"><img src="../../android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png"></div>
+        <div class="mono">
+          <svg viewBox="0 0 108 108"><g transform="translate(16.2 17.086) scale(0.073828)" fill="none" stroke="#2a2470">
+            <path d="M362 790 L362 460 C362 314.8 444.5 280.5 512 196 C579.5 280.5 662 314.8 662 460 L662 790" stroke-width="100" stroke-miterlimit="8"/>
+            <path d="M362 530 L662 530" stroke-width="88"/></g></svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="glass" style="margin-bottom:24px">
+    <h2>Текстуры</h2>
+    <div class="grid g3" style="margin:0">
+      <div class="tex" style="background:url(../textures/cosmos-bg.svg) center/cover"><span class="cap">cosmos-bg.svg / .jpg</span></div>
+      <div class="tex" style="background:url(../textures/stars-layer.svg) 0 0/256px 256px, #0d1030"><span class="cap">stars-layer.svg (tile 512)</span></div>
+      <div class="tex" style="background:url(../textures/glass-noise.png), linear-gradient(135deg,#7b5cff,#3fe0ff)"><span class="cap">glass-noise.png (tile 256)</span></div>
+    </div>
+  </div>
+
+  <div class="glass">
+    <h2>Палитра</h2>
+    <div class="palette">
+      <div class="sw" style="background:#070816"><b>space-900</b>#070816</div>
+      <div class="sw" style="background:#0d1030"><b>space-800</b>#0d1030</div>
+      <div class="sw" style="background:#161a46"><b>space-700</b>#161a46</div>
+      <div class="sw" style="background:#7b5cff"><b>nebula-violet</b>#7b5cff</div>
+      <div class="sw" style="background:#d65bff"><b>nebula-magenta</b>#d65bff</div>
+      <div class="sw" style="background:#3fe0ff;color:#070816"><b>aurora-cyan</b>#3fe0ff</div>
+      <div class="sw" style="background:#f4f6ff;color:#070816"><b>star-white</b>#f4f6ff</div>
+    </div>
+    <div class="grad"></div>
+    <div class="grad2"></div>
+  </div>
+</div>
+</body>
+</html>

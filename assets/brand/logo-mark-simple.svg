@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>AHbsolute Browser</title>
+  <defs>
+    <linearGradient id="s-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7b5cff"/><stop offset="0.5" stop-color="#4b3bd6"/><stop offset="1" stop-color="#0d1030"/>
+    </linearGradient>
+    <radialGradient id="s-glow" cx="0.85" cy="0.95" r="0.7"><stop offset="0" stop-color="#3fe0ff" stop-opacity="0.85"/><stop offset="1" stop-color="#3fe0ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="s-spec" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.35"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="s-clip"><path d="M310.40000000000003 16 H713.5999999999999 C925.2 16 1008 98.8 1008 310.40000000000003 V713.5999999999999 C1008 925.2 925.2 1008 713.5999999999999 1008 H310.40000000000003 C98.8 1008 16 925.2 16 713.5999999999999 V310.40000000000003 C16 98.8 98.8 16 310.40000000000003 16 Z"/></clipPath>
+  </defs>
+  <g clip-path="url(#s-clip)">
+    <path d="M310.40000000000003 16 H713.5999999999999 C925.2 16 1008 98.8 1008 310.40000000000003 V713.5999999999999 C1008 925.2 925.2 1008 713.5999999999999 1008 H310.40000000000003 C98.8 1008 16 925.2 16 713.5999999999999 V310.40000000000003 C16 98.8 98.8 16 310.40000000000003 16 Z" fill="url(#s-bg)"/>
+    <path d="M310.40000000000003 16 H713.5999999999999 C925.2 16 1008 98.8 1008 310.40000000000003 V713.5999999999999 C1008 925.2 925.2 1008 713.5999999999999 1008 H310.40000000000003 C98.8 1008 16 925.2 16 713.5999999999999 V310.40000000000003 C16 98.8 98.8 16 310.40000000000003 16 Z" fill="url(#s-glow)"/>
+    <rect x="0" y="0" width="1024" height="400" fill="url(#s-spec)"/>
+  </g>
+  <path d="M322 850 L322 470 C322 310.0 417.0 252.4 512 150 C607.0 252.4 702 310.0 702 470 L702 850" fill="none" stroke="#f4f6ff" stroke-width="168" stroke-linejoin="miter" stroke-miterlimit="8"/>
+  <path d="M322 590 L702 590" fill="none" stroke="#f4f6ff" stroke-width="150"/>
+</svg>

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- AHbsolute adaptive icon background: deep space gradient with violet nebula glow and cyan horizon. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="linear"
+                android:angle="315"
+                android:startColor="#FF161A46"
+                android:centerColor="#FF0D1030"
+                android:endColor="#FF070816" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.3"
+                android:centerY="0.28"
+                android:gradientRadius="62%p"
+                android:startColor="#B37B5CFF"
+                android:centerColor="#337B5CFF"
+                android:endColor="#007B5CFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.78"
+                android:centerY="0.22"
+                android:gradientRadius="40%p"
+                android:startColor="#80D65BFF"
+                android:endColor="#00D65BFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:centerX="0.62"
+                android:centerY="0.95"
+                android:gradientRadius="55%p"
+                android:startColor="#803FE0FF"
+                android:endColor="#003FE0FF" />
+        </shape>
+    </item>
+</layer-list>

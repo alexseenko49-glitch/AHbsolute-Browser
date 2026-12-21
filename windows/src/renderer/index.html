@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru" data-theme="cosmos-glass" data-glass="on" data-bg="theme">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src 'self'" />
+    <title>AHbsolute Browser</title>
+    <link rel="stylesheet" href="../../../shared/ui/themes/all.css" />
+    <link rel="stylesheet" href="./chrome.css" />
+    <script type="module" src="./chrome.js"></script>
+  </head>
+  <body>
+    <div id="app" class="chrome">
+      <header class="titlebar" id="titlebar">
+        <div class="brand" title="AHbsolute Browser">
+          <img src="../../../assets/brand/logo-mark.svg" alt="" width="22" height="22" />
+        </div>
+        <div class="tabstrip-slot" id="slotTop"></div>
+        <div class="drag-spacer"></div>
+        <div class="win-controls">
+          <button class="win-btn" data-win="minimize" tabindex="-1"></button>
+          <button class="win-btn" data-win="maximize" tabindex="-1"></button>
+          <button class="win-btn win-btn--close" data-win="close" tabindex="-1"></button>
+        </div>
+      </header>
+
+      <div class="toolbar-wrap">
+        <nav class="toolbar glass" id="toolbar" aria-label="toolbar"></nav>
+      </div>
+
+      <div class="bookmarks-bar" id="bookmarksBar" hidden></div>
+
+      <div class="findbar glass" id="findbar" hidden>
+        <span class="findbar__icon" id="findIcon"></span>
+        <input id="findInput" type="text" data-i18n-placeholder="find.placeholder" spellcheck="false" />
+        <span class="findbar__count" id="findCount"></span>
+        <button class="icon-btn" id="findPrev" data-i18n-title="tb.back"></button>
+        <button class="icon-btn" id="findNext" data-i18n-title="tb.forward"></button>
+        <button class="icon-btn" id="findClose" data-i18n-title="common.close"></button>
+      </div>
+
+      <div class="viewport" id="viewport">
+        <div class="viewport__crashed" id="crashed" hidden></div>
+      </div>
+
+      <div class="tabstrip-slot tabstrip-slot--bottom" id="slotBottom"></div>
+    </div>
+
+    <!-- Tab strip (moved into the top or bottom slot according to config) -->
+    <div class="tabstrip" id="tabstrip" role="tablist">
+      <div class="tabs" id="tabs"></div>
+      <button class="icon-btn tab-new" id="newTabBtn" data-i18n-title="tb.newTab"></button>
+    </div>
+
+    <!-- Popups (shown in overlay mode, above the page) -->
+    <ul class="omni-drop glass glass--float" id="omniDrop" role="listbox" hidden></ul>
+    <div class="panel glass glass--float" id="menuPanel" hidden></div>
+    <div class="panel glass glass--float" id="downloadsPanel" hidden></div>
+    <div class="scrim" id="scrim" hidden></div>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AHbsolute" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">@color/nebula_violet</item>
+        <item name="colorPrimaryDark">@color/space_900</item>
+        <item name="colorAccent">@color/aurora_cyan</item>
+        <item name="android:windowBackground">@drawable/bg_cosmos</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColorPrimary">@color/star_white</item>
+        <item name="android:colorBackground">@color/space_900</item>
+        <item name="popupMenuStyle">@style/Widget.AHbsolute.PopupMenu</item>
+        <item name="android:popupMenuStyle">@style/Widget.AHbsolute.PopupMenu</item>
+        <item name="textAppearanceLargePopupMenu">@style/TextAppearance.AHbsolute.Menu</item>
+        <item name="textAppearanceSmallPopupMenu">@style/TextAppearance.AHbsolute.Menu</item>
+        <item name="android:alertDialogTheme">@style/Theme.AHbsolute.Dialog</item>
+        <item name="alertDialogTheme">@style/Theme.AHbsolute.Dialog</item>
+    </style>
+
+    <style name="Widget.AHbsolute.PopupMenu" parent="Widget.AppCompat.PopupMenu">
+        <item name="android:popupBackground">@drawable/bg_popup</item>
+        <item name="overlapAnchor">false</item>
+    </style>
+
+    <style name="TextAppearance.AHbsolute.Menu" parent="TextAppearance.AppCompat.Widget.PopupMenu.Large">
+        <item name="android:textColor">@color/star_white</item>
+    </style>
+
+    <style name="Theme.AHbsolute.Dialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorAccent">@color/aurora_cyan</item>
+        <item name="android:windowBackground">@drawable/bg_popup</item>
+        <item name="android:textColorPrimary">@color/star_white</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "@ahbsolute/shared-ui",
+  "private": true,
+  "type": "module",
+  "description": "Shared UI (themes, internal pages, config schema) for AHbsolute Browser on Windows and Android"
+}

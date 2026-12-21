@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru" data-theme="cosmos-glass" data-glass="on" data-bg="theme">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src *; font-src 'self' data:" />
+    <title data-i18n="newtab.title">Новая вкладка</title>
+    <link rel="icon" href="../../assets/brand/logo-mark.svg" />
+    <link rel="stylesheet" href="./themes/all.css" />
+    <link rel="stylesheet" href="./newtab.css" />
+    <script type="module" src="./newtab.js"></script>
+  </head>
+  <body>
+    <main class="nt">
+      <section class="nt-hero">
+        <img class="nt-logo" id="logo" src="../../assets/brand/logo-mark.svg" alt="AHbsolute Browser" width="72" height="72" />
+        <div class="nt-clock" id="clock" aria-live="off">
+          <div class="nt-time" id="time">00:00</div>
+          <div class="nt-date" id="date"></div>
+        </div>
+        <p class="nt-greeting" id="greeting"></p>
+      </section>
+
+      <p class="nt-private glass" id="privateNote" hidden>
+        <span class="nt-private__icon" id="privateIcon"></span><span data-i18n="newtab.private"></span>
+      </p>
+
+      <form class="nt-search glass glass--float" id="searchForm" role="search" autocomplete="off">
+        <span class="nt-search__icon" id="searchIcon"></span>
+        <input id="q" class="nt-search__input" type="text" spellcheck="false" autocapitalize="off" enterkeyhint="go" aria-autocomplete="list" aria-controls="suggest" />
+        <span class="nt-search__engine" id="engineName"></span>
+        <ul class="nt-suggest" id="suggest" role="listbox" hidden></ul>
+      </form>
+
+      <section class="nt-tiles" id="tiles" aria-label="Speed dial"></section>
+    </main>
+
+    <button class="nt-customize glass icon-btn" id="customize" data-i18n-title="newtab.customize" data-i18n-aria="newtab.customize"></button>
+
+    <dialog class="glass glass--float" id="tileDialog">
+      <form method="dialog" class="tile-form" id="tileForm">
+        <h2 id="tileDialogTitle" data-i18n="newtab.addTile"></h2>
+        <label><span data-i18n="common.title"></span><input class="field" name="title" maxlength="60" /></label>
+        <label><span data-i18n="common.url"></span><input class="field" name="url" required placeholder="https://" /></label>
+        <div class="tile-form__actions">
+          <button class="btn btn--danger" value="delete" id="tileDelete" type="submit" data-i18n="common.delete"></button>
+          <span style="flex: 1"></span>
+          <button class="btn" value="cancel" type="submit" formnovalidate data-i18n="common.cancel"></button>
+          <button class="btn btn--primary" value="save" type="submit" data-i18n="common.save"></button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>

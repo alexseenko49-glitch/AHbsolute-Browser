@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradient fallback for the cosmos backdrop (the real texture is loaded from
+     assets/textures/cosmos-bg.jpg at runtime). -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:angle="300" android:startColor="#0D1030" android:centerColor="#070816" android:endColor="#090A22" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:gradientRadius="420dp" android:centerX="0.2" android:centerY="0.25"
+                android:startColor="#667B5CFF" android:endColor="#007B5CFF" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <gradient android:type="radial" android:gradientRadius="380dp" android:centerX="0.85" android:centerY="0.85"
+                android:startColor="#443FE0FF" android:endColor="#003FE0FF" />
+        </shape>
+    </item>
+</layer-list>

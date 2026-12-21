@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru" data-theme="cosmos-glass" data-glass="on" data-bg="theme">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'; connect-src *" />
+    <title data-i18n="settings.title">Настройки</title>
+    <link rel="icon" href="../../assets/brand/logo-mark.svg" />
+    <link rel="stylesheet" href="./themes/all.css" />
+    <link rel="stylesheet" href="./settings.css" />
+    <script type="module" src="./settings.js"></script>
+  </head>
+  <body>
+    <div class="st">
+      <aside class="st-nav glass">
+        <a class="st-brand" href="#appearance">
+          <img src="../../assets/brand/logo-mark.svg" alt="" width="34" height="34" />
+          <span><b>AHbsolute</b><small data-i18n="settings.title"></small></span>
+        </a>
+        <nav id="nav">
+          <a href="#appearance" data-icon="palette" data-i18n-key="nav.appearance"></a>
+          <a href="#glass" data-icon="glass" data-i18n-key="nav.glass"></a>
+          <a href="#layout" data-icon="layout" data-i18n-key="nav.layout"></a>
+          <a href="#search" data-icon="search" data-i18n-key="nav.search"></a>
+          <a href="#newtab" data-icon="grid" data-i18n-key="nav.newtab"></a>
+          <a href="#privacy" data-icon="shield" data-i18n-key="nav.privacy"></a>
+          <a href="#language" data-icon="language" data-i18n-key="nav.language"></a>
+          <a href="#advanced" data-icon="code" data-i18n-key="nav.advanced"></a>
+          <a href="#account" data-icon="user" data-i18n-key="nav.account"></a>
+          <a href="#about" data-icon="info" data-i18n-key="nav.about"></a>
+        </nav>
+      </aside>
+
+      <main class="st-main" id="main">
+        <!-- ============================================================ Appearance -->
+        <section id="appearance" class="st-section">
+          <h2 data-i18n="nav.appearance"></h2>
+          <div class="card glass">
+            <h3 data-i18n="appearance.theme"></h3>
+            <p class="hint" data-i18n="appearance.themeHint"></p>
+            <div class="themes" id="themes" role="radiogroup"></div>
+          </div>
+          <div class="card glass">
+            <div class="row">
+              <span data-i18n="appearance.accent"></span>
+              <div class="accents" id="accents">
+                <input type="color" class="swatch" data-path="theme.accent" aria-label="accent" />
+              </div>
+            </div>
+            <div class="row">
+              <span data-i18n="appearance.background"></span>
+              <div class="segmented" data-path="theme.background.type">
+                <button type="button" data-value="theme" data-i18n="appearance.bg.theme"></button>
+                <button type="button" data-value="cosmos" data-i18n="appearance.bg.cosmos"></button>
+                <button type="button" data-value="solid" data-i18n="appearance.bg.solid"></button>
+                <button type="button" data-value="image" data-i18n="appearance.bg.image"></button>
+              </div>
+            </div>
+            <div class="row" data-show-if="theme.background.type=solid">
+              <span data-i18n="appearance.bgColor"></span>
+              <input type="color" class="swatch" data-path="theme.background.color" />
+            </div>
+            <div class="row" data-show-if="theme.background.type=image">
+              <span data-i18n="appearance.bgImage"></span>
+              <input class="field" type="url" data-path="theme.background.imageUrl" placeholder="https://…/wallpaper.jpg" />
+            </div>
+            <label class="row">
+              <span data-i18n="appearance.animations"></span>
+              <span class="switch"><input type="checkbox" data-path="layout.animations" /><span></span></span>
+            </label>
+          </div>
+        </section>
+
+        <!-- ============================================================ Liquid Glass -->
+        <section id="glass" class="st-section">
+          <h2 data-i18n="nav.glass"></h2>
+          <div class="card glass">
+            <label class="row">
+              <span><span data-i18n="glass.enabled"></span><small class="hint" data-i18n="glass.enabledHint"></small></span>
+              <span class="switch"><input type="checkbox" data-path="glass.enabled" /><span></span></span>
+            </label>
+            <div class="glass-preview" aria-hidden="true">
+              <div class="glass-preview__bg"></div>
+              <div class="glass-preview__bar glass">
+                <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                <span class="glass-preview__omni" data-i18n="omnibox.placeholder"></span>
+              </div>
+              <div class="glass-preview__card glass"><b data-i18n="glass.preview"></b><span>Liquid Glass</span></div>
+            </div>
+            <div class="sliders" data-disabled-unless="glass.enabled">
+              <div class="row"><span data-i18n="glass.blur"></span><input type="range" class="range" data-path="glass.blur" min="0" max="64" step="1" /><output data-fmt="px"></output></div>
+              <div class="row"><span data-i18n="glass.transparency"></span><input type="range" class="range" data-path="glass.transparency" min="0" max="1" step="0.01" /><output data-fmt="pct"></output></div>
+              <div class="row"><span data-i18n="glass.tint"></span><input type="color" class="swatch" data-path="glass.tint" /><output></output></div>
+              <div class="row"><span data-i18n="glass.tintStrength"></span><input type="range" class="range" data-path="glass.tintStrength" min="0" max="0.6" step="0.01" /><output data-fmt="pct"></output></div>
+              <div class="row"><span data-i18n="glass.specular"></span><input type="range" class="range" data-path="glass.specular" min="0" max="1" step="0.01" /><output data-fmt="pct"></output></div>
+              <div class="row"><span data-i18n="glass.saturation"></span><input type="range" class="range" data-path="glass.saturation" min="1" max="2.5" step="0.05" /><output data-fmt="x"></output></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Layout -->
+        <section id="layout" class="st-section">
+          <h2 data-i18n="nav.layout"></h2>
+          <div class="card glass">
+            <h3 data-i18n="layout.toolbar"></h3>
+            <p class="hint" data-i18n="layout.toolbarHint"></p>
+            <div class="tb-preview glass" id="tbPreview" aria-hidden="true"></div>
+            <ul class="tb-editor" id="tbEditor"></ul>
+          </div>
+          <div class="card glass">
+            <div class="row">
+              <span data-i18n="layout.tabBar"></span>
+              <div class="segmented" data-path="layout.tabBarPosition">
+                <button type="button" data-value="top" data-i18n="layout.top"></button>
+                <button type="button" data-value="bottom" data-i18n="layout.bottom"></button>
+              </div>
+            </div>
+            <div class="row">
+              <span data-i18n="layout.addressBar"></span>
+              <div class="segmented" data-path="layout.addressBarPosition">
+                <button type="button" data-value="top" data-i18n="layout.top"></button>
+                <button type="button" data-value="bottom" data-i18n="layout.bottom"></button>
+              </div>
+            </div>
+            <label class="row">
+              <span data-i18n="layout.compact"></span>
+              <span class="switch"><input type="checkbox" data-path="layout.compact" /><span></span></span>
+            </label>
+            <label class="row" data-platforms="windows web">
+              <span data-i18n="layout.bookmarksBar"></span>
+              <span class="switch"><input type="checkbox" data-path="layout.showBookmarksBar" /><span></span></span>
+            </label>
+            <div class="row"><span data-i18n="layout.cornerRadius"></span><input type="range" class="range" data-path="layout.cornerRadius" min="0" max="28" step="1" /><output data-fmt="px"></output></div>
+            <div class="row"><span data-i18n="layout.uiScale"></span><input type="range" class="range" data-path="layout.uiScale" min="0.8" max="1.4" step="0.05" /><output data-fmt="pct"></output></div>
+            <div class="row"><span data-i18n="layout.fontSize"></span><input type="range" class="range" data-path="layout.fontSize" min="11" max="20" step="1" /><output data-fmt="px"></output></div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Search -->
+        <section id="search" class="st-section">
+          <h2 data-i18n="nav.search"></h2>
+          <div class="card glass">
+            <h3 data-i18n="search.engine"></h3>
+            <div class="engines" id="engines" role="radiogroup"></div>
+            <div class="row stack" data-show-if="search.engine=custom">
+              <span data-i18n="search.customTemplate"></span>
+              <input class="field" id="customTemplate" type="url" placeholder="https://example.com/search?q=%s" />
+              <small class="hint error" id="templateError" hidden data-i18n="search.customInvalid"></small>
+            </div>
+            <label class="row">
+              <span data-i18n="search.suggestions"></span>
+              <span class="switch"><input type="checkbox" data-path="search.suggestions" /><span></span></span>
+            </label>
+            <div class="row stack">
+              <span data-i18n="search.homepage"></span>
+              <input class="field" type="url" data-path="homepage" placeholder="ahb://newtab" />
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================ New tab -->
+        <section id="newtab" class="st-section">
+          <h2 data-i18n="nav.newtab"></h2>
+          <div class="card glass">
+            <label class="row"><span data-i18n="newtabSettings.logo"></span><span class="switch"><input type="checkbox" data-path="newTab.showLogo" /><span></span></span></label>
+            <label class="row"><span data-i18n="newtabSettings.clock"></span><span class="switch"><input type="checkbox" data-path="newTab.showClock" /><span></span></span></label>
+            <label class="row"><span data-i18n="newtabSettings.search"></span><span class="switch"><input type="checkbox" data-path="newTab.showSearch" /><span></span></span></label>
+            <label class="row"><span data-i18n="newtabSettings.tiles"></span><span class="switch"><input type="checkbox" data-path="newTab.showTiles" /><span></span></span></label>
+          </div>
+          <div class="card glass">
+            <h3 data-i18n="newtabSettings.tilesList"></h3>
+            <ul class="tile-editor" id="tileEditor"></ul>
+            <div class="actions">
+              <button class="btn" id="addTile" type="button" data-i18n="newtab.addTile"></button>
+              <button class="btn" id="resetTiles" type="button" data-i18n="newtabSettings.resetTiles"></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Privacy -->
+        <section id="privacy" class="st-section">
+          <h2 data-i18n="nav.privacy"></h2>
+          <div class="card glass">
+            <label class="row"><span data-i18n="privacy.saveHistory"></span><span class="switch"><input type="checkbox" data-path="privacy.saveHistory" /><span></span></span></label>
+            <label class="row"><span data-i18n="privacy.restoreTabs"></span><span class="switch"><input type="checkbox" data-path="privacy.restoreTabs" /><span></span></span></label>
+            <label class="row"><span data-i18n="privacy.dnt"></span><span class="switch"><input type="checkbox" data-path="privacy.doNotTrack" /><span></span></span></label>
+            <label class="row"><span data-i18n="privacy.thirdParty"></span><span class="switch"><input type="checkbox" data-path="privacy.blockThirdPartyCookies" /><span></span></span></label>
+            <label class="row"><span data-i18n="privacy.clearOnExit"></span><span class="switch"><input type="checkbox" data-path="privacy.clearOnExit" /><span></span></span></label>
+            <div class="actions"><button class="btn btn--danger" id="clearData" type="button" data-i18n="privacy.clearNow"></button></div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Language -->
+        <section id="language" class="st-section">
+          <h2 data-i18n="nav.language"></h2>
+          <div class="card glass">
+            <div class="row">
+              <span data-i18n="language.label"></span>
+              <div class="segmented" data-path="language">
+                <button type="button" data-value="ru">Русский</button>
+                <button type="button" data-value="en">English</button>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Advanced -->
+        <section id="advanced" class="st-section">
+          <h2 data-i18n="nav.advanced"></h2>
+          <div class="card glass">
+            <h3 data-i18n="advanced.json"></h3>
+            <p class="hint" data-i18n="advanced.jsonHint"></p>
+            <textarea class="field" id="jsonEditor" rows="14" spellcheck="false" aria-label="JSON"></textarea>
+            <small class="hint error" id="jsonError" hidden></small>
+            <div class="actions">
+              <button class="btn btn--primary" id="applyJson" type="button" data-i18n="advanced.apply"></button>
+              <button class="btn" id="exportJson" type="button" data-i18n="advanced.export"></button>
+              <label class="btn" tabindex="0"><span data-i18n="advanced.import"></span><input type="file" id="importJson" accept="application/json,.json" hidden /></label>
+              <button class="btn btn--danger" id="resetAll" type="button" data-i18n="advanced.reset"></button>
+            </div>
+          </div>
+          <div class="card glass">
+            <h3 data-i18n="advanced.css"></h3>
+            <p class="hint" data-i18n="advanced.cssHint"></p>
+            <textarea class="field" id="cssEditor" rows="8" spellcheck="false" placeholder=".glass { border-radius: 22px; }" aria-label="CSS"></textarea>
+            <div class="actions"><button class="btn btn--primary" id="applyCss" type="button" data-i18n="advanced.apply"></button></div>
+          </div>
+        </section>
+
+        <!-- ============================================================ Account -->
+        <section id="account" class="st-section">
+          <h2 data-i18n="nav.account"></h2>
+          <div class="card glass account">
+            <div class="account__avatar" id="accountIcon"></div>
+            <div>
+              <h3><span data-i18n="account.title"></span> <span class="badge" data-i18n="common.soon"></span></h3>
+              <p class="hint" data-i18n="account.soon"></p>
+            </div>
+          </div>
+        </section>
+
+        <!-- ============================================================ About -->
+        <section id="about" class="st-section">
+          <h2 data-i18n="nav.about"></h2>
+          <div class="card glass about">
+            <img class="about__logo" src="../../assets/brand/logo-full.svg" alt="AHbsolute Browser" />
+            <p class="hint" data-i18n="about.tagline"></p>
+            <dl class="about__info">
+              <dt data-i18n="about.version"></dt><dd id="aboutVersion">—</dd>
+              <dt data-i18n="about.engine"></dt><dd id="aboutEngine">—</dd>
+              <dt data-i18n="about.platform"></dt><dd id="aboutPlatform">—</dd>
+            </dl>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

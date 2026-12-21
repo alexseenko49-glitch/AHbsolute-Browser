@@ -1,0 +1,28 @@
+/* «Liquid Glass (светлая)» — bright frosted glass over a soft aurora wash. */
+:root[data-theme='liquid-light'] {
+  --bg-base: #eef0fb;
+  --text: #15173a;
+  --text-dim: rgb(21 23 58 / 0.66);
+  --text-faint: rgb(21 23 58 / 0.4);
+  --surface-rgb: 255 255 255;
+  --surface-solid: #ffffff;
+  --rim-rgb: 255 255 255;
+  --shadow-rgb: 40 36 110;
+  --hover: rgb(21 23 58 / 0.06);
+  --active: rgb(21 23 58 / 0.1);
+  --field-bg: rgb(255 255 255 / 0.55);
+  --separator: rgb(21 23 58 / 0.1);
+  --accent-2: #12b5d8;
+}
+:root[data-bg='theme'][data-theme='liquid-light'] .ahb-backdrop__image {
+  background:
+    radial-gradient(55% 50% at 15% 20%, rgb(123 92 255 / 0.35), transparent 70%),
+    radial-gradient(45% 45% at 85% 15%, rgb(214 91 255 / 0.22), transparent 70%),
+    radial-gradient(60% 50% at 80% 90%, rgb(63 224 255 / 0.32), transparent 70%),
+    radial-gradient(50% 40% at 20% 95%, rgb(255 200 240 / 0.35), transparent 70%),
+    linear-gradient(160deg, #f6f3ff 0%, #eaf4ff 55%, #f3f0ff 100%);
+}
+:root[data-bg='theme'][data-theme='liquid-light'] .ahb-backdrop__glow {
+  background: radial-gradient(35% 35% at 60% 40%, rgb(255 255 255 / 0.6), transparent 70%);
+  animation: ahb-drift 30s ease-in-out infinite alternate;
+}

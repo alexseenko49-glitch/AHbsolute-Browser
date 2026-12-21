@@ -1,0 +1,43 @@
+{
+  "name": "AHbsolute Browser Design 1 — Космос и Liquid Glass",
+  "version": 1,
+  "colors": {
+    "space-900": "#070816",
+    "space-800": "#0d1030",
+    "space-700": "#161a46",
+    "nebula-violet": "#7b5cff",
+    "nebula-magenta": "#d65bff",
+    "aurora-cyan": "#3fe0ff",
+    "star-white": "#f4f6ff"
+  },
+  "extra": {
+    "space-950-vignette": "#02030a",
+    "space-850": "#090a1f",
+    "violet-deep": "#4b3bd6",
+    "glyph-shade": "#c9d6ff",
+    "wordmark-secondary": "#b9c2ff",
+    "star-cyan": "#bff4ff",
+    "star-lilac": "#e3d8ff",
+    "star-pink": "#ffe9f6"
+  },
+  "gradients": {
+    "primary": ["#7b5cff", "#3fe0ff"],
+    "primary-3": ["#7b5cff", "#d65bff", "#3fe0ff"],
+    "orbit": ["#d65bff", "#7b5cff", "#3fe0ff"],
+    "space": ["#161a46", "#0d1030", "#070816"],
+    "simple-mark": ["#7b5cff", "#4b3bd6", "#0d1030"]
+  },
+  "glass": {
+    "fill": "rgba(244, 246, 255, 0.08)",
+    "fill-strong": "rgba(244, 246, 255, 0.14)",
+    "border": "rgba(255, 255, 255, 0.18)",
+    "highlight": "rgba(255, 255, 255, 0.42)",
+    "rim-bottom": "rgba(63, 224, 255, 0.45)",
+    "backdrop-blur": "24px",
+    "backdrop-saturate": "160%"
+  },
+  "typography": {
+    "wordmark": "Inter Display Bold (AHbsolute) + Inter Display Light (Browser), converted to paths",
+    "ui": "Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+  }
+}

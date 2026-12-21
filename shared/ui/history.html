@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ru" data-theme="cosmos-glass" data-glass="on" data-bg="theme">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src * data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self'" />
+    <title data-i18n="history.title">История</title>
+    <link rel="icon" href="../../assets/brand/logo-mark.svg" />
+    <link rel="stylesheet" href="./themes/all.css" />
+    <link rel="stylesheet" href="./list.css" />
+    <script type="module" src="./history.js"></script>
+  </head>
+  <body>
+    <main class="lp">
+      <header class="lp-head">
+        <h1><span id="titleIcon" data-icon="history"></span><span data-i18n="history.title">История</span></h1>
+        <button class="btn btn--danger" id="clear" type="button" data-i18n="history.clear"></button>
+      </header>
+      <label class="lp-search glass"><span id="searchIcon"></span><input id="q" type="search" data-i18n-placeholder="history.search" /></label>
+      <div id="list" class="lp-list"></div>
+    </main>
+  </body>
+</html>
