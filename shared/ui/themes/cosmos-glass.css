@@ -1,0 +1,18 @@
+/* AHbsolute Browser Design 1 — «Космос и Liquid Glass» (main / default theme).
+   Deep-space backdrop (see base.css cosmos backdrop rules) with violet-tinted
+   frosted glass panels and a cyan/violet specular rim. */
+:root[data-theme='cosmos-glass'] {
+  --bg-base: #070816;
+  --text: #f4f6ff;
+  --text-dim: rgb(244 246 255 / 0.7);
+  --text-faint: rgb(244 246 255 / 0.42);
+  --surface-rgb: 26 30 78;
+  --surface-solid: #14173a;
+  --rim-rgb: 214 222 255;
+  --shadow-rgb: 2 3 14;
+  --hover: rgb(255 255 255 / 0.09);
+  --active: rgb(255 255 255 / 0.15);
+  --field-bg: rgb(255 255 255 / 0.065);
+  --separator: rgb(214 222 255 / 0.11);
+  --accent-2: #3fe0ff;
+}

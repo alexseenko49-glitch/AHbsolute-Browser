@@ -1,0 +1,18 @@
+/* «Тёмная» — calm neutral dark theme without the cosmic backdrop. */
+:root[data-theme='dark'] {
+  --bg-base: #111218;
+  --text: #ecedf3;
+  --text-dim: rgb(236 237 243 / 0.66);
+  --text-faint: rgb(236 237 243 / 0.4);
+  --surface-rgb: 34 35 46;
+  --surface-solid: #1c1d26;
+  --rim-rgb: 255 255 255;
+  --shadow-rgb: 0 0 0;
+  --hover: rgb(255 255 255 / 0.07);
+  --active: rgb(255 255 255 / 0.12);
+  --field-bg: rgb(255 255 255 / 0.05);
+  --separator: rgb(255 255 255 / 0.08);
+}
+:root[data-bg='theme'][data-theme='dark'] .ahb-backdrop {
+  background: radial-gradient(120% 80% at 50% 0%, #1a1b26 0%, #111218 60%);
+}

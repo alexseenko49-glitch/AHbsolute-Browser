@@ -1,0 +1,16 @@
+{
+  "name": "ahbsolute-browser",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AHbsolute Browser — Chromium-based browser for Windows and Android (Cosmos & Liquid Glass)",
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test \"shared/tests/*.test.js\"",
+    "lint": "node scripts/check-shared.mjs",
+    "preview": "node scripts/preview-server.mjs",
+    "ui-check": "node scripts/ui-check.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

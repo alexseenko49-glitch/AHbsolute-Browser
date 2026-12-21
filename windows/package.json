@@ -1,0 +1,70 @@
+{
+  "name": "ahbsolute-browser",
+  "productName": "AHbsolute Browser",
+  "version": "1.0.0",
+  "description": "AHbsolute Browser — Chromium-based browser with the Cosmos & Liquid Glass theme",
+  "author": "AHbsolute",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "src/main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --ahb-dev",
+    "smoke": "electron . --ahb-smoke=out/smoke",
+    "test": "node --test \"test/*.test.js\"",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder --win --x64 --arm64",
+    "dist:x64": "electron-builder --win --x64"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.ahbsolute.browser",
+    "productName": "AHbsolute Browser",
+    "copyright": "© AHbsolute",
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      { "from": "../shared/ui", "to": "shared/ui", "filter": ["**/*"] },
+      { "from": "../assets", "to": "assets", "filter": ["**/*"] }
+    ],
+    "asar": true,
+    "win": {
+      "icon": "../assets/brand/icon.ico",
+      "target": [
+        { "target": "nsis", "arch": ["x64", "arm64"] },
+        { "target": "portable", "arch": ["x64"] }
+      ],
+      "artifactName": "AHbsolute-Browser-${version}-${arch}-${target}.${ext}",
+      "fileAssociations": [
+        { "ext": ["htm", "html"], "name": "HTML Document", "role": "Viewer" }
+      ],
+      "protocols": [
+        { "name": "Web URL", "schemes": ["http", "https"] }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "AHbsolute Browser",
+      "installerIcon": "../assets/brand/icon.ico",
+      "uninstallerIcon": "../assets/brand/icon.ico",
+      "installerLanguages": ["ru_RU", "en_US"],
+      "language": "1049"
+    },
+    "portable": {
+      "artifactName": "AHbsolute-Browser-${version}-portable.${ext}"
+    }
+  }
+}

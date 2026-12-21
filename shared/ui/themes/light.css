@@ -1,0 +1,16 @@
+/* «Светлая» — plain light theme. */
+:root[data-theme='light'] {
+  --bg-base: #f4f5f8;
+  --text: #1b1c24;
+  --text-dim: rgb(27 28 36 / 0.64);
+  --text-faint: rgb(27 28 36 / 0.4);
+  --surface-rgb: 255 255 255;
+  --surface-solid: #ffffff;
+  --rim-rgb: 255 255 255;
+  --shadow-rgb: 30 32 60;
+  --hover: rgb(27 28 36 / 0.06);
+  --active: rgb(27 28 36 / 0.1);
+  --field-bg: rgb(27 28 36 / 0.04);
+  --separator: rgb(27 28 36 / 0.1);
+  --accent-2: #0ea5c6;
+}
