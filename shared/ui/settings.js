@@ -245,7 +245,6 @@ function makeSortable(container, itemSel, onMove) {
 // ------------------------------------------------------------------ search engines
 const ENGINE_STYLE = {
   google: ['G', 'linear-gradient(135deg,#4285f4,#34a853)'],
-  yandex: ['Я', 'linear-gradient(135deg,#fc3f1d,#ff7a59)'],
   bing: ['b', 'linear-gradient(135deg,#008373,#2ab7ca)'],
   duckduckgo: ['D', 'linear-gradient(135deg,#de5833,#f39c5a)'],
   custom: ['%s', 'var(--brand-gradient)'],

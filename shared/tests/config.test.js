@@ -106,6 +106,11 @@ test('custom search template validation', () => {
   assert.equal(c.search.customTemplate, '');
 });
 
+test('removed search engine falls back to the default', () => {
+  const c = normalizeConfig({ search: { engine: 'yandex' } });
+  assert.equal(c.search.engine, defaultConfig().search.engine);
+});
+
 test('export → import round-trip', () => {
   const c = patchConfig(defaultConfig(), { theme: { id: 'liquid-light' }, glass: { blur: 12 } });
   const res = importConfig(exportConfig(c));

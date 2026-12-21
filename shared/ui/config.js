@@ -43,10 +43,8 @@ export const DEFAULT_TILES = [
   { title: 'YouTube', url: 'https://www.youtube.com/' },
   { title: 'Wikipedia', url: 'https://ru.wikipedia.org/' },
   { title: 'GitHub', url: 'https://github.com/' },
-  { title: 'Яндекс', url: 'https://ya.ru/' },
   { title: 'Google', url: 'https://www.google.com/' },
   { title: 'Reddit', url: 'https://www.reddit.com/' },
-  { title: 'VK', url: 'https://vk.com/' },
   { title: 'Telegram', url: 'https://web.telegram.org/' },
 ];
 
@@ -237,7 +235,7 @@ export function normalizeConfig(input) {
       toolbar: normalizeToolbar(layout.toolbar, d.layout.toolbar),
     },
     search: {
-      engine: oneOf(search.engine, ['google', 'yandex', 'bing', 'duckduckgo', 'custom'], d.search.engine),
+      engine: oneOf(search.engine, ['google', 'bing', 'duckduckgo', 'custom'], d.search.engine),
       customTemplate: validTemplate(search.customTemplate) ? search.customTemplate.trim() : '',
       suggestions: bool(search.suggestions, d.search.suggestions),
     },

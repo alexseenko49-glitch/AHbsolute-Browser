@@ -23,7 +23,7 @@ test('URLs are detected', () => {
   assert.equal(url('192.168.0.1'), 'http://192.168.0.1/');
   assert.equal(url('10.0.0.1:8080/admin'), 'http://10.0.0.1:8080/admin');
   assert.equal(url('example.com:8443'), 'https://example.com:8443/');
-  assert.equal(url('яндекс.рф'), 'https://xn--d1acpjx3f.xn--p1ai/');
+  assert.equal(url('bücher.de'), 'https://xn--bcher-kva.de/');
   assert.equal(url('sub.domain.co.uk'), 'https://sub.domain.co.uk/');
 });
 
@@ -48,7 +48,7 @@ test('queries are detected', () => {
 
 test('search URL building for every engine', () => {
   assert.equal(buildSearchUrl({ engine: 'google' }, 'cats & dogs'), 'https://www.google.com/search?q=cats+%26+dogs');
-  assert.equal(buildSearchUrl({ engine: 'yandex' }, 'погода'), 'https://yandex.ru/search/?text=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0');
+  assert.equal(buildSearchUrl({ engine: 'bing' }, 'погода'), 'https://www.bing.com/search?q=%D0%BF%D0%BE%D0%B3%D0%BE%D0%B4%D0%B0');
   assert.equal(buildSearchUrl({ engine: 'bing' }, 'a'), 'https://www.bing.com/search?q=a');
   assert.equal(buildSearchUrl({ engine: 'duckduckgo' }, 'a b'), 'https://duckduckgo.com/?q=a+b');
   assert.equal(buildSearchUrl({ engine: 'custom', customTemplate: 'https://s.example/find/%s?again=%s' }, 'x'), 'https://s.example/find/x?again=x');

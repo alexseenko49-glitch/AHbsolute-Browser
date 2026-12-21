@@ -79,7 +79,7 @@ const services = {
       const timer = setTimeout(() => ctrl.abort(), 2500);
       const res = await net.fetch(url, { signal: ctrl.signal, credentials: 'omit' });
       clearTimeout(timer);
-      // Yandex/Google may answer in a legacy charset for some locales; we ask
+      // Some engines may answer in a legacy charset for some locales; we ask
       // for the UTF-8 OpenSearch flavour which they all support.
       return searchLib.parseSuggestions(await res.text(), 6);
     } catch {

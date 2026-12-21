@@ -11,11 +11,6 @@ export const SEARCH_ENGINES = {
     search: 'https://www.google.com/search?q=%s',
     suggest: 'https://suggestqueries.google.com/complete/search?client=firefox&q=%s',
   },
-  yandex: {
-    name: 'Яндекс',
-    search: 'https://yandex.ru/search/?text=%s',
-    suggest: 'https://suggest.yandex.ru/suggest-ff.cgi?part=%s',
-  },
   bing: {
     name: 'Bing',
     search: 'https://www.bing.com/search?q=%s',

@@ -12,7 +12,6 @@ object SearchEngines {
 
     val ENGINES: Map<String, Engine> = linkedMapOf(
         "google" to Engine("Google", "https://www.google.com/search?q=%s", "https://suggestqueries.google.com/complete/search?client=firefox&q=%s"),
-        "yandex" to Engine("Яндекс", "https://yandex.ru/search/?text=%s", "https://suggest.yandex.ru/suggest-ff.cgi?part=%s"),
         "bing" to Engine("Bing", "https://www.bing.com/search?q=%s", "https://api.bing.com/osjson.aspx?query=%s"),
         "duckduckgo" to Engine("DuckDuckGo", "https://duckduckgo.com/?q=%s", "https://duckduckgo.com/ac/?type=list&q=%s"),
     )

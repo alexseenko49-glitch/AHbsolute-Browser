@@ -6,6 +6,7 @@ import { createRequire } from 'node:module';
 import fs from 'node:fs';
 import path from 'node:path';
 import { startPreviewServer } from './preview-server.mjs';
+import { DEFAULT_TILES } from '../shared/ui/config.js';
 
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
@@ -40,7 +41,8 @@ async function open(url, viewport = { width: 1280, height: 800 }) {
 // ---------------------------------------------------------------- new tab
 {
   const page = await open('/shared/ui/newtab.html');
-  check((await page.locator('.tile').count()) >= 8, 'newtab: speed-dial tiles rendered');
+  // default tiles + the "add site" tile
+  check((await page.locator('.tile').count()) === DEFAULT_TILES.length + 1, 'newtab: speed-dial tiles rendered');
   check((await page.locator('html').getAttribute('data-theme')) === 'cosmos-glass', 'newtab: default theme is cosmos-glass');
   await page.fill('#q', 'example.com');
   await page.waitForTimeout(100);
